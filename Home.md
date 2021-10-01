@@ -1,0 +1,7 @@
+Welcome to the Hacktoberfest-2021 wiki!
+
+Every year in October we celebrate Hacktoberfest which is an open-source celebration for our global community. This fest is open to everyone worldwide whether you're a student starting to learn code, developers, event host, or even a company of any size. Hacktoberfest is gaining popularity every year and in 2020 around the first 70,000 participants were eligible to get the limited-edition T-shirt and cool stickers. This fest is playing a vital role in generating awareness and helping to drive the growth of open-source contributions for an ever-growing community. People from all backgrounds and skill levels are encouraged to complete the challenge.
+
+<li> Hacktober is a global event and anyone can participate irrespective of their background and skill levels
+<li> Participants who successfully complete the challenge will be eligible to receive a limited-edition T-shirt👕and lots of cool stickers👨‍💻from Hacktoberfest sponsors like Dev, Github, Digitalocean, and intel.
+<li> Four pull requests must be submitted to public Github repositories with ‘hacktoberfest’ tag OR the maintainer can accept your PullRequest by merging it, adding the “hacktoberfest-accepted” label to it, or approving it.
